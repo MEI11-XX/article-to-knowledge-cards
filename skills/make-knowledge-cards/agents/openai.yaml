@@ -1,0 +1,22 @@
+name: make-knowledge-cards
+display_name: 知识卡片生成
+version: 1.0.0
+description: 把用户粘贴的文章正文或本地 Markdown/TXT 文件提炼成 5～8 张知识卡片，每张卡片包含标题、核心知识、简明解释、例子或自测题。
+entrypoint: SKILL.md
+license: MIT
+keywords:
+  - knowledge-cards
+  - learning
+  - note-taking
+  - markdown
+  - text-to-cards
+inputs:
+  - type: text
+    description: 用户直接粘贴的文章正文
+  - type: file
+    description: 本地 Markdown(.md) 或纯文本(.txt) 文件
+unsupported:
+  - 网页抓取
+  - PDF 解析
+  - Anki 导出
+  - 图形界面
